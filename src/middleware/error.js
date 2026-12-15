@@ -26,7 +26,7 @@ const globalErrorHandler = (err, req, res, next) => {
         res.status(status).render(`errors/${template}`, context);
     } catch (renderErr) {
         if (!res.headerSent) {
-            res.Status(status).send(`<h1>Error ${status}</h1><p>An error occured.</p>`);
+            res.Status(status).send(`<h1>Error ${status}</h1><p>An error occurred.</p>`);
         };
     };
 };   
