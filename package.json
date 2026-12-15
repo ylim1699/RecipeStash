@@ -1,0 +1,30 @@
+{
+  "name": "recipestash",
+  "version": "1.0.0",
+  "description": "A web extension that takes in social media transcript and turns organizes it into a readable format and saves it for the user.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon --env-file=.env server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ylim1699/RecipeStash.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/ylim1699/RecipeStash/issues"
+  },
+  "homepage": "https://github.com/ylim1699/RecipeStash#readme",
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "ws": "^8.23.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
